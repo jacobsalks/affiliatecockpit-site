@@ -190,3 +190,6 @@ section.alt{background:var(--bg-2);border-top:1px solid var(--line);border-botto
 footer.site{border-top:1px solid var(--line)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){ body{background-attachment:scroll} }
+.lbl-short{display:none}
+@media (max-width:420px){ .lbl-long{display:none} .lbl-short{display:inline} }
+.cta-box .fine{color:var(--muted)}
