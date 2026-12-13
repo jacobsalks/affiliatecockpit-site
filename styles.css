@@ -193,3 +193,37 @@ footer.site{border-top:1px solid var(--line)}
 .lbl-short{display:none}
 @media (max-width:420px){ .lbl-long{display:none} .lbl-short{display:inline} }
 .cta-box .fine{color:var(--muted)}
+
+/* ---------- Launch list sign-up form (hero and bottom box) ---------- */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+#join,#joined,#join-error{scroll-margin-top:90px}
+.join{max-width:560px;margin:0}
+.cta-box .join{margin:0 auto}
+.join-fields{display:grid;grid-template-columns:1fr 1.25fr;gap:10px;align-items:stretch}
+.join-fields .btn{grid-column:1/-1;width:100%}
+.join input{width:100%;min-width:0;font:inherit;font-size:16px;color:var(--text);background:rgba(255,255,255,.06);border:1px solid var(--line-hi,var(--line));
+  border-radius:999px;padding:13px 18px;outline:none;transition:border-color .15s ease, box-shadow .15s ease}
+.join input::placeholder{color:var(--soft)}
+.join input:focus{border-color:rgba(60,232,255,.7);box-shadow:0 0 0 3px rgba(34,211,238,.18),0 0 18px rgba(34,211,238,.18)}
+.join button.btn{border:0;cursor:pointer;font:inherit;font-weight:700;font-size:15px;white-space:nowrap}
+.join button.btn[disabled]{opacity:.65;cursor:progress;transform:none}
+.join-note{font-size:13px;color:var(--soft);margin:10px 0 0}
+.cta-box .join-note{color:var(--muted);margin:10px auto 0}
+.join-msg{margin:10px 0 0;font-size:15px;min-height:0}
+.join-msg:empty{display:none}
+.join-msg.bad{color:#ff8fab}
+.join.done .join-fields,.join.done .join-note{display:none}
+.join.done .join-msg{font-size:17px;color:var(--text);background:rgba(34,211,238,.1);border:1px solid rgba(60,232,255,.35);border-radius:16px;padding:14px 18px;
+  box-shadow:0 0 24px rgba(34,211,238,.12)}
+.cta-box .join-msg{max-width:none}
+/* No script: the server sends people back to #joined or #join-error */
+.join-done{display:none;margin:0 0 14px;padding:14px 18px;border-radius:16px;background:rgba(34,211,238,.1);border:1px solid rgba(60,232,255,.35);color:var(--text)}
+.join-done.bad{background:rgba(255,90,130,.08);border-color:rgba(255,120,160,.4)}
+.join-done:target{display:block}
+#joined:target ~ #join{display:none}
+@media (max-width:720px){
+  .join-fields{grid-template-columns:1fr}
+  .join input,.join button.btn{padding:15px 18px}
+  .join button.btn{font-size:16px}
+}

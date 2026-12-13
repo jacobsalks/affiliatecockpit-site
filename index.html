@@ -27,7 +27,7 @@
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
       <a href="#privacy">Your data</a>
-      <a class="btn small" href="mailto:jake@affiliatecockpit.app?subject=Notify%20me%20when%20Affiliate%20Cockpit%20launches"><span class="lbl-long">Get notified at launch</span><span class="lbl-short">Notify me</span></a>
+      <a class="btn small" href="#join"><span class="lbl-long">Get notified at launch</span><span class="lbl-short">Notify me</span></a>
     </nav>
   </div>
 </header>
@@ -39,11 +39,21 @@
         <span class="pill"><i></i> Coming soon · Private beta</span>
         <h1>Your TikTok Shop affiliate business, <em>in one cockpit.</em></h1>
         <p class="lead">Affiliate Cockpit is a dashboard for TikTok Shop affiliate creators. Connect your creator account and see your orders, GMV, commissions, showcase and samples in one clear view, so you know what's earning and what to post next.</p>
-        <div class="cta-row">
-          <a class="btn" href="mailto:jake@affiliatecockpit.app?subject=Notify%20me%20when%20Affiliate%20Cockpit%20launches">Get notified at launch</a>
-          <a class="btn ghost" href="#features">See what it does</a>
-        </div>
-        <p class="fine">Built by an active TikTok Shop affiliate creator. We'll email you when the beta opens.</p>
+        <div class="join-done" id="joined" tabindex="-1"><b>You're on the list!</b> We'll email you as soon as Affiliate Cockpit opens.</div>
+        <div class="join-done bad" id="join-error" tabindex="-1">That didn't go through. Please check your email and try again.</div>
+        <form class="join" id="join" action="https://app.affiliatecockpit.app/api/launch-list" method="post">
+          <div class="join-fields">
+            <label class="sr" for="join-name">Name (optional)</label>
+            <input id="join-name" name="name" type="text" autocomplete="given-name" maxlength="80" placeholder="Name (optional)">
+            <label class="sr" for="join-email">Email</label>
+            <input id="join-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254" required placeholder="Your email">
+            <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+            <button class="btn" type="submit">Notify me at launch</button>
+          </div>
+          <p class="join-msg" role="status" aria-live="polite"></p>
+          <p class="join-note">We'll only email you about the launch. By signing up you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+        </form>
+        <p class="fine">Built by an active TikTok Shop affiliate creator. <a href="#features">See what it does</a></p>
       </div>
 
       <div class="mock" role="img" aria-label="Preview of the Affiliate Cockpit dashboard with sample numbers">
@@ -145,8 +155,19 @@
       <div class="cta-box">
         <span class="eyebrow">Private beta</span>
         <h2>Be first in line</h2>
-        <p>Affiliate Cockpit is in development and opening to a small group of creators first. Email us to join the launch list, and we'll let you know as soon as it opens.</p>
-        <a class="btn" href="mailto:jake@affiliatecockpit.app?subject=Notify%20me%20when%20Affiliate%20Cockpit%20launches">Get notified at launch</a>
+        <p>Affiliate Cockpit is in development and opening to a small group of creators first. Join the launch list and we'll let you know as soon as it opens.</p>
+        <form class="join" id="join-2" action="https://app.affiliatecockpit.app/api/launch-list" method="post">
+          <div class="join-fields">
+            <label class="sr" for="join-2-name">Name (optional)</label>
+            <input id="join-2-name" name="name" type="text" autocomplete="given-name" maxlength="80" placeholder="Name (optional)">
+            <label class="sr" for="join-2-email">Email</label>
+            <input id="join-2-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254" required placeholder="Your email">
+            <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+            <button class="btn" type="submit">Notify me at launch</button>
+          </div>
+          <p class="join-msg" role="status" aria-live="polite"></p>
+          <p class="join-note">We'll only email you about the launch. By signing up you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+        </form>
         <p class="fine" style="margin:16px auto 0">Or email <a href="mailto:jake@affiliatecockpit.app">jake@affiliatecockpit.app</a></p>
       </div>
     </div>
@@ -171,5 +192,6 @@
   </div>
 </footer>
 
+<script src="join.js" defer></script>
 </body>
 </html>
