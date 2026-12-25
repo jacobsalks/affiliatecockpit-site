@@ -62,9 +62,10 @@ h1 em{font-style:normal;color:var(--accent)}
 .chart{background:#0f1114;border:1px solid var(--line);border-radius:12px;padding:12px 12px 6px;margin-bottom:12px}
 .chart svg{display:block;width:100%;height:auto}
 .rows{background:#0f1114;border:1px solid var(--line);border-radius:12px;padding:6px 12px}
-.rows div{display:flex;justify-content:space-between;font-size:13px;padding:8px 0;border-bottom:1px solid #20242a;color:var(--muted)}
+.rows div{display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-size:13px;padding:8px 0;border-bottom:1px solid #20242a;color:var(--muted)}
 .rows div:last-child{border-bottom:0}
-.rows b{color:var(--text);font-weight:600}
+.rows span{min-width:0;color:var(--text)}
+.rows b{color:var(--muted);font-weight:600;text-align:left;max-width:none}
 @media (max-width:420px){ .kpi b{font-size:16px} .kpi{padding:10px} }
 
 /* sections */
@@ -81,6 +82,11 @@ h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-.02em;margi
 .card .ico svg{width:22px;height:22px}
 .card h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
 .card p{margin:0;color:var(--muted);font-size:16px}
+.roadmap{margin-top:56px;padding-top:40px;border-top:1px solid var(--line)}
+.roadmap h2{font-size:clamp(24px,3vw,32px)}
+.card.planned{opacity:.92}
+.card.planned .ico{background:rgba(167,139,250,.12);color:var(--accent-2);box-shadow:none}
+.legal h3{font-size:18px;margin:22px 0 8px;letter-spacing:-.01em;color:var(--text)}
 
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
 @media (max-width:800px){ .steps{grid-template-columns:1fr} }
@@ -130,8 +136,8 @@ h1{font-size:clamp(30px,4vw,42px);margin:6px 0 6px}
 
 .cta-box .btn{background:var(--ink-on-accent);color:var(--accent)}
 .cta-box .btn:hover{box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.rows div{gap:12px}
-.rows b{text-align:right}
+.rows div{gap:3px}
+.rows b{text-align:left}
 .cta-box .btn{overflow-wrap:anywhere;max-width:100%}
 @media (max-width:420px){
   .wrap{padding:0 16px}
@@ -177,6 +183,7 @@ h1 em{background:linear-gradient(90deg,#3ce8ff,#a78bfa);-webkit-background-clip:
 .rows div{border-bottom-color:rgba(140,150,255,.1)}
 section.alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .card .ico{background:rgba(34,211,238,.12);color:var(--accent);box-shadow:0 0 16px rgba(34,211,238,.15)}
+.card.planned .ico{background:rgba(167,139,250,.12);color:var(--accent-2);box-shadow:none}
 .step::before{background:linear-gradient(135deg,#22d3ee,#8b5cf6);color:#fff;box-shadow:0 0 14px rgba(34,211,238,.35)}
 .checks li{border-bottom-color:var(--line)}
 .checks li::before{background:rgba(34,211,238,.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233ce8ff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}

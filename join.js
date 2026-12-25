@@ -19,7 +19,7 @@
         if (!ok && d.error) text = d.error;
       } catch (_) { text = 'We couldn\'t reach the server. Check your connection and try again.'; }
       if (ok) {
-        for (const f of forms) { f.classList.add('done'); f.querySelector('.join-msg').textContent = "You're on the list! We'll email you as soon as Affiliate Cockpit opens."; }
+        for (const f of forms) { f.classList.add('done'); f.querySelector('.join-msg').textContent = "You're on the list! We'll email you with launch and feature updates."; }
       } else {
         msg.classList.add('bad'); msg.textContent = text;
         btn.disabled = false; btn.textContent = label;
