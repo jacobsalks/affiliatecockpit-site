@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Affiliate Cockpit · The dashboard for TikTok Shop affiliate creators</title>
-<meta name="description" content="Affiliate Cockpit is a dashboard for TikTok Shop affiliate creators. With your permission, see your affiliate orders, GMV, commissions, showcase and samples in one place. Coming soon.">
+<title>Affiliate Cockpit · Dashboard for TikTok creators</title>
+<meta name="description" content="Affiliate Cockpit is a dashboard for TikTok creators. Connect your TikTok account to see profile stats and public video performance, and draft six-part, price-free TikTok scripts from the details you enter.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Affiliate Cockpit">
-<meta property="og:description" content="The dashboard for TikTok Shop affiliate creators. Coming soon.">
+<meta property="og:title" content="Affiliate Cockpit · Dashboard for TikTok creators">
+<meta property="og:description" content="See your TikTok profile stats and public video performance, and draft six-part, price-free scripts from the details you enter.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#06070c">
 </head>
@@ -27,7 +27,7 @@
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
       <a href="#privacy">Your data</a>
-      <a class="btn small" href="#join"><span class="lbl-long">Get notified at launch</span><span class="lbl-short">Notify me</span></a>
+      <a class="btn small" href="#join"><span class="lbl-long">Join the launch list</span><span class="lbl-short">Join list</span></a>
     </nav>
   </div>
 </header>
@@ -36,10 +36,10 @@
   <section class="hero">
     <div class="wrap grid">
       <div>
-        <span class="pill"><i></i> Coming soon · Private beta</span>
-        <h1>Your TikTok Shop affiliate business, <em>in one cockpit.</em></h1>
-        <p class="lead">Affiliate Cockpit is a dashboard for TikTok Shop affiliate creators. Connect your creator account and see your orders, GMV, commissions, showcase and samples in one clear view, so you know what's earning and what to post next.</p>
-        <div class="join-done" id="joined" tabindex="-1"><b>You're on the list!</b> We'll email you as soon as Affiliate Cockpit opens.</div>
+        <span class="pill"><i></i> For TikTok creators</span>
+        <h1>Your TikTok profile and videos, <em>in one cockpit.</em></h1>
+        <p class="lead">Connect your TikTok account to see your profile stats, follower, total like and video counts, and public video metrics including views, likes, comments and shares. Then draft price-free six-part TikTok scripts from the product notes you enter.</p>
+        <div class="join-done" id="joined" tabindex="-1"><b>You're on the list!</b> We'll email you with launch and feature updates.</div>
         <div class="join-done bad" id="join-error" tabindex="-1">That didn't go through. Please check your email and try again.</div>
         <form class="join" id="join" action="https://app.affiliatecockpit.app/api/launch-list" method="post">
           <div class="join-fields">
@@ -48,21 +48,21 @@
             <label class="sr" for="join-email">Email</label>
             <input id="join-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254" required placeholder="Your email">
             <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
-            <button class="btn" type="submit">Notify me at launch</button>
+            <button class="btn" type="submit">Join the launch list</button>
           </div>
           <p class="join-msg" role="status" aria-live="polite"></p>
-          <p class="join-note">We'll only email you about the launch. By signing up you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <p class="join-note">We'll email you with launch and feature updates. By signing up you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
         </form>
         <p class="fine">Built by an active TikTok Shop affiliate creator. <a href="#features">See what it does</a></p>
       </div>
 
-      <div class="mock" role="img" aria-label="Preview of the Affiliate Cockpit dashboard with sample numbers">
+      <div class="mock" role="img" aria-label="Preview of the Affiliate Cockpit dashboard with sample profile and video numbers">
         <div class="bar"><div class="dots"><span></span><span></span><span></span></div><span class="tag">Preview · sample data</span></div>
-        <div class="tabs"><span>This month</span><span>60 days</span><span class="on">90 days</span><span>Lifetime</span></div>
+        <div class="tabs"><span class="on">Profile</span><span>Videos</span><span>Scripts</span></div>
         <div class="kpis">
-          <div class="kpi"><small>GMV</small><b>$18,420</b></div>
-          <div class="kpi"><small>Commission</small><b>$2,764</b></div>
-          <div class="kpi"><small>Orders</small><b>1,083</b></div>
+          <div class="kpi"><small>Followers</small><b>24,180</b></div>
+          <div class="kpi"><small>Total likes</small><b>186,420</b></div>
+          <div class="kpi"><small>Public videos</small><b>142</b></div>
         </div>
         <div class="chart">
           <svg viewBox="0 0 300 90" aria-hidden="true">
@@ -72,9 +72,9 @@
           </svg>
         </div>
         <div class="rows">
-          <div><span>Top showcase product</span><b>Insulated bottle</b></div>
-          <div><span>Samples waiting on videos</span><b>4</b></div>
-          <div><span>Estimated vs. paid commission</span><b>$2,764 / $1,910</b></div>
+          <div><span>Kitchen restock hook</span><b>48.2k views · 3.1k likes · 214 comments · 890 shares</b></div>
+          <div><span>Morning routine, no talking</span><b>31.6k views · 2.4k likes · 168 comments · 512 shares</b></div>
+          <div><span>Three ways I film a product</span><b>19.8k views · 1.7k likes · 92 comments · 305 shares</b></div>
         </div>
       </div>
     </div>
@@ -83,38 +83,71 @@
   <section id="features" class="alt">
     <div class="wrap">
       <span class="eyebrow">Features</span>
-      <h2>Everything you check every day, in one place</h2>
-      <p class="sub">Stop jumping between screens and spreadsheets. Affiliate Cockpit pulls your own TikTok Shop affiliate data, with your permission, and lays it out the way a creator actually thinks about it.</p>
+      <h2>Your TikTok numbers and next script, in one place</h2>
+      <p class="sub">Affiliate Cockpit reads your own TikTok profile and public video stats with your permission, then helps you draft the next video from notes you enter.</p>
       <div class="cards">
         <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+          <h3>Profile and audience stats</h3>
+          <p>See follower count, following count, total likes and video count from the TikTok account you connect.</p>
+        </div>
+        <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
-          <h3>GMV over time</h3>
-          <p>See your sales by month, the last 60 and 90 days, and lifetime, so you can spot what's growing.</p>
-        </div>
-        <div class="card">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg></div>
-          <h3>Commissions, clearly</h3>
-          <p>Track estimated and paid commission side by side, including bonus and shop ads commission where TikTok reports it.</p>
-        </div>
-        <div class="card">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2l-2 4v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6l-2-4z"/><path d="M4 6h16M16 10a4 4 0 0 1-8 0"/></svg></div>
-          <h3>Affiliate orders</h3>
-          <p>Every order in one list, with the product, status and whether it came from a video or a LIVE.</p>
+          <h3>Public video performance</h3>
+          <p>Review views, likes, comments and shares on your public videos so you can see how each post is doing.</p>
         </div>
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 6.9L12 17.6 5.7 21l1.5-6.9L2 9.3l7-.8z"/></svg></div>
-          <h3>Showcase winners</h3>
-          <p>Find which products in your own showcase earn the most, and which ones aren't pulling their weight.</p>
+          <h3>Top-performing videos</h3>
+          <p>Spot which of your public videos are pulling the most views and engagement, then plan the next post around what already works.</p>
         </div>
         <div class="card">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div>
-          <h3>Sample tracking</h3>
-          <p>Keep tabs on the free samples you've requested and received, and the videos you still owe on each one.</p>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+          <h3>AI script writer</h3>
+          <p>Draft a six-part TikTok script from details you enter: hook, early CTA, hook 2, hook 3, key points and CTA. Scripts never mention prices. You can edit and save them.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h14"/></svg></div>
+          <h3>Hooks and drafts</h3>
+          <p>Keep hooks and script drafts organized so you can reopen, edit and reuse the lines that already sound like you.</p>
         </div>
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15h3"/></svg></div>
-          <h3>Daily posting plan</h3>
-          <p>Plan what to post each day around the products that are actually earning for you.</p>
+          <h3>Posting plan</h3>
+          <p>Plan what to post next from the videos and scripts you already have, so the next upload is easier to start.</p>
+        </div>
+      </div>
+
+      <div class="roadmap" id="roadmap">
+        <span class="eyebrow">Planned · On the roadmap</span>
+        <h2>TikTok Shop affiliate tools are planned</h2>
+        <p class="sub">These TikTok Shop features are not available yet. Affiliate Cockpit does not currently show Shop orders, commissions, showcase products or samples.</p>
+        <div class="cards">
+          <div class="card planned">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+            <h3>GMV over time</h3>
+            <p>Planned: see affiliate sales by period once a TikTok Shop connection is available.</p>
+          </div>
+          <div class="card planned">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg></div>
+            <h3>Commissions</h3>
+            <p>Planned: track estimated and paid commission after TikTok Shop affiliate data can be connected.</p>
+          </div>
+          <div class="card planned">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2l-2 4v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6l-2-4z"/><path d="M4 6h16M16 10a4 4 0 0 1-8 0"/></svg></div>
+            <h3>Affiliate orders</h3>
+            <p>Planned: list affiliate orders with product, status and whether a sale came from a video or a LIVE.</p>
+          </div>
+          <div class="card planned">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 6.9L12 17.6 5.7 21l1.5-6.9L2 9.3l7-.8z"/></svg></div>
+            <h3>Showcase products</h3>
+            <p>Planned: see which products in your showcase are earning, once Shop showcase data is connected.</p>
+          </div>
+          <div class="card planned">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div>
+            <h3>Sample tracking</h3>
+            <p>Planned: keep tabs on sample requests, deliveries and posting deadlines for each sample.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -124,11 +157,11 @@
     <div class="wrap">
       <span class="eyebrow">How it works</span>
       <h2>Up and running in minutes</h2>
-      <p class="sub">No spreadsheets to keep up and no data to copy over.</p>
+      <p class="sub">Connect once, then use your own TikTok numbers and the notes you enter.</p>
       <div class="steps">
-        <div class="step"><h3>Connect your account</h3><p>Sign in with your TikTok Shop creator account and choose what Affiliate Cockpit may read. Nothing is read until you approve it.</p></div>
-        <div class="step"><h3>See your numbers</h3><p>Your orders, GMV, commissions, showcase and samples show up in one dashboard, updated for you.</p></div>
-        <div class="step"><h3>Decide what's next</h3><p>Use what's working to plan your next posts. You can disconnect at any time.</p></div>
+        <div class="step"><h3>Connect your TikTok account</h3><p>Sign in with TikTok and choose what Affiliate Cockpit may read. Nothing is read until you approve it.</p></div>
+        <div class="step"><h3>See your numbers</h3><p>See your profile, follower counts, and public video stats in one dashboard.</p></div>
+        <div class="step"><h3>Decide what's next</h3><p>Spot what's working, draft price-free six-part scripts, and plan your next posts. Disconnect anytime.</p></div>
       </div>
     </div>
   </section>
@@ -142,7 +175,7 @@
         <a class="btn ghost" href="privacy.html">Read the privacy policy</a>
       </div>
       <ul class="checks">
-        <li><b>Permission first.</b> We access your TikTok Shop data only after you authorize it, and only the parts you approve.</li>
+        <li><b>Permission first.</b> We access your TikTok data only after you authorize it, and only the parts you approve.</li>
         <li><b>Never sold.</b> We don't sell your data or share it with other creators, brands or advertisers.</li>
         <li><b>Never pooled.</b> Your data is used to run your own dashboard, shown only to you and never combined with other creators' data.</li>
         <li><b>You're in control.</b> Disconnect any time and your TikTok data is deleted right away, or email us to delete everything.</li>
@@ -153,9 +186,9 @@
   <section id="launch">
     <div class="wrap">
       <div class="cta-box">
-        <span class="eyebrow">Private beta</span>
-        <h2>Be first in line</h2>
-        <p>Affiliate Cockpit is in development and opening to a small group of creators first. Join the launch list and we'll let you know as soon as it opens.</p>
+        <span class="eyebrow">Launch list</span>
+        <h2>Get launch and feature updates</h2>
+        <p>Join the launch list and we'll email you when Affiliate Cockpit launches and when new features are ready.</p>
         <form class="join" id="join-2" action="https://app.affiliatecockpit.app/api/launch-list" method="post">
           <div class="join-fields">
             <label class="sr" for="join-2-name">Name (optional)</label>
@@ -163,10 +196,10 @@
             <label class="sr" for="join-2-email">Email</label>
             <input id="join-2-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="254" required placeholder="Your email">
             <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
-            <button class="btn" type="submit">Notify me at launch</button>
+            <button class="btn" type="submit">Join the launch list</button>
           </div>
           <p class="join-msg" role="status" aria-live="polite"></p>
-          <p class="join-note">We'll only email you about the launch. By signing up you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          <p class="join-note">We'll email you with launch and feature updates. By signing up you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
         </form>
         <p class="fine" style="margin:16px auto 0">Or email <a href="mailto:jake@affiliatecockpit.app">jake@affiliatecockpit.app</a></p>
       </div>
