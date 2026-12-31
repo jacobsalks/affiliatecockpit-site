@@ -22,6 +22,7 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 nav.top a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:15px}
 nav.top a:hover{color:var(--text)}
 nav.top .btn{margin-left:22px}
+nav.top a.btn,nav.top a.btn:hover{color:#fff}
 @media (max-width:720px){ nav.top a:not(.btn){display:none} nav.top .btn{margin-left:0} }
 
 .btn{display:inline-block;background:var(--accent);color:var(--ink-on-accent);font-weight:700;text-decoration:none;
